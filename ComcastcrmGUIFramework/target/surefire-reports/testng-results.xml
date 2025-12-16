@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="3" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-16T04:43:30Z" name="Suite" finished-at="2025-12-16T04:45:14Z" duration-ms="103923">
+    <groups>
+    </groups>
+    <test started-at="2025-12-16T04:43:30Z" name="Test" finished-at="2025-12-16T04:45:14Z" duration-ms="103923">
+      <class name="com.comcast.crm.contacttest.CreateContactTest">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:com.comcast.crm.contacttest.CreateContactTest@a38c7fe]" started-at="2025-12-16T04:43:30Z" name="configBS" finished-at="2025-12-16T04:43:30Z" duration-ms="642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBS -->
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.comcast.crm.contacttest.CreateContactTest@a38c7fe]" started-at="2025-12-16T04:43:30Z" name="configBC" finished-at="2025-12-16T04:43:33Z" duration-ms="2418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.comcast.crm.contacttest.CreateContactTest@a38c7fe]" started-at="2025-12-16T04:43:33Z" name="configBM" finished-at="2025-12-16T04:43:40Z" duration-ms="7217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createContactWithOrgTest()[pri:0, instance:com.comcast.crm.contacttest.CreateContactTest@a38c7fe]" started-at="2025-12-16T04:43:40Z" name="createContactWithOrgTest" finished-at="2025-12-16T04:45:08Z" duration-ms="88615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactWithOrgTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.comcast.crm.contacttest.CreateContactTest@a38c7fe]" started-at="2025-12-16T04:45:08Z" name="configAM" finished-at="2025-12-16T04:45:14Z" duration-ms="5222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.comcast.crm.contacttest.CreateContactTest@a38c7fe]" started-at="2025-12-16T04:45:14Z" name="configAC" finished-at="2025-12-16T04:45:14Z" duration-ms="427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+        <test-method is-config="true" signature="configAS()[pri:0, instance:com.comcast.crm.contacttest.CreateContactTest@a38c7fe]" started-at="2025-12-16T04:45:14Z" name="configAS" finished-at="2025-12-16T04:45:14Z" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAS -->
+      </class> <!-- com.comcast.crm.contacttest.CreateContactTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
