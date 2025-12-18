@@ -58,6 +58,8 @@ public class BaseClass {
 		}
 		sdriver=driver;
 		UtilityClassObject.setDriver(driver);
+		String acBrowser=driver.getTitle();
+		System.out.println(acBrowser);
 	}
 	@BeforeMethod(groups= {"smokeTest","regressionTest"})
 	public void configBM() throws Exception {
